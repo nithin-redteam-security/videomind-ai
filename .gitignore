@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/playwright-report/
+frontend/test-results/
+
+# Local Data & Databases
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+data/
+uploads/
+temp/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+*.tsbuildinfo
